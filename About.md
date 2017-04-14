@@ -17,3 +17,4 @@ Optimize your WiFi network using WiFiAnalyzer by examining surrounding WiFi netw
 * Dark or Light theme available
 * Pause/Resume scanning
 * Swipe left/right at the bottom of the screen to navigate to the next/previous screen
+* Available filters: WiFi band, Signal strength, Security and SSID
