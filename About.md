@@ -5,3 +5,15 @@ Optimize your WiFi network using WiFiAnalyzer by examining surrounding WiFi netw
 ### Android OS Requirements
 * Minimum: Jelly Bean (Version 4.1 - API 16)
 * Recommended: Marshmallow (Version 6.0 - API 23)
+
+## Features
+* Identify nearby Access Points
+* Graph channels signal strength
+* Graph Access Point signal strength over time
+* Analyze WiFi networks to rate channels
+* HT/VHT Detection - 40/80/160MHz (Requires Android OS 6+)
+* Access Point view complete or compact
+* Export access points details
+* Dark or Light theme available
+* Pause/Resume scanning
+* Swipe left/right at the bottom of the screen to navigate to the next/previous screen
