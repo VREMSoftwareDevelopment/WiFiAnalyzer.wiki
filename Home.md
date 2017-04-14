@@ -1,5 +1,7 @@
 ### Welcome to the WiFiAnalyzer wiki!
 
-* [About WiFiAnalyzer](About)
+* [About](About)
+* [Features](Features)
+* [Usage Tips](UsageTips)
 * [Frequently Asked Questions](FAQ)
 
