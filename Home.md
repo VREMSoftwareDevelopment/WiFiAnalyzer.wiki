@@ -2,6 +2,7 @@
 
 * [About](About)
 * [Features](Features)
-* [Usage Tips](UsageTips)
+* [Usage Tips](Usage-Tips)
+* [How-to](How-to)
 * [Frequently Asked Questions](FAQ)
 
