@@ -1,7 +1,7 @@
 ### Welcome to the WiFiAnalyzer wiki!
 
 * [About](About)
-* [Contribute](Contribute)
+* [Pull Request](Pull-Request)
 * [Feedback](Feedback)
 * [Features](Features)
 * [Usage Tips](Usage-Tips)
