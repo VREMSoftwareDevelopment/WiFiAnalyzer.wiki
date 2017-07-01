@@ -1,4 +1,4 @@
-# Submit a pull request
+# How to submit a pull request
 - When starting to work on a feature or bug that has been reported, please add a comment to it that you are working on it.
 - Fork the repository
 - Please make sure that you are using `feature` branch, since all the WiFiAnalyzer changes are done on the `feature` branch!
