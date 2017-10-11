@@ -1,5 +1,5 @@
 
-## Android OS 6 may require Location Service to be switched on
+## Android OS 6+ may require Location Service to be switched on
 
 Some users running Android OS 6+ (Marshmallow 6.X, Nougat 7.X or Oreo 8.X) have reported that the location service must be enabled for the application to see WiFi networks. 
 
