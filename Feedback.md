@@ -7,7 +7,7 @@ Bug reports and feature requests can be submitted [here](https://github.com/VREM
 - Please provide a screenshot of the issue you are reporting (To take a screenshot on  your smartphone press [Power] + [Volume down] at the same time for a few seconds)
 
 ## Note:
-- Some bugs only occur on certain devices or versions of Android, please provide the following information Device/Android OS (`Settings → About Phone`) and WiFiAnalyzer version (`Menu -> About`)
+- Some bugs only occur on certain devices or versions of Android, please provide the following screenshots/information Device/Android OS (`Settings → About Phone`) and WiFiAnalyzer version (`Menu -> About`)
 
 # How to submit a feature request
 - Make sure you are using the latest version of WiFiAnalyzer.
