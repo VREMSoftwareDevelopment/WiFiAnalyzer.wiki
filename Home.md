@@ -1,4 +1,4 @@
-### Welcome to the WiFiAnalyzer wiki!
+### Welcome to the WiFi Analyzer wiki!
 
 * [About](About)
 * [Pull Request](Pull-Request)
