@@ -8,5 +8,5 @@
 * Export access points details
 * Dark or Light theme available
 * Pause/Resume scanning
-* Swipe left/right at the bottom of the screen to navigate to the next/previous screen
 * Available filters: WiFi band, Signal strength, Security and SSID
+* Vendor/OUI Database Lookup
