@@ -8,10 +8,3 @@ Bug reports and feature requests can be submitted [here](https://github.com/VREM
 
 ## Note:
 - Some bugs only occurs on certain devices or versions of Android, please provide the following screenshots/information Device/Android OS (`Settings → About Phone`) and WiFi Analyzer version (`Menu -> About`)
-
-# How to submit a feature request
-- Make sure you are using the latest version of WiFi Analyzer.
-- Please search issues to see if the same feature has already been submitted.
-- If an feature has already been opened, feel free to add more useful information to it. Otherwise, open a new feature request (one feature per request).
-- Please provide an explanation how the feature solves the problem you are having.
-- UI feature request, please  describe what the UI would look like and how the user would interact with it.
