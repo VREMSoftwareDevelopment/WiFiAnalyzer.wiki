@@ -1,7 +1,7 @@
 
 ## Android OS 6+ may require Location Service to be switched on
 
-Some users running Android OS 6+ (Marshmallow 6.X, Nougat 7.X, Oreo 8.X or Pie 9.X) have reported that the location service must be enabled for the application to see WiFi networks. 
+Some users running Android OS 6+ (Marshmallow) have reported that the location service must be enabled for the application to see WiFi networks. 
 
 Users using the the above versions of Android OS may need to turn on the location service, even though WiFi Analyzer does not explicitly require it. 
 
