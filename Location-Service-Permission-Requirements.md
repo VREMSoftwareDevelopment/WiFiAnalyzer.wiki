@@ -2,10 +2,10 @@
 Since the latest release of Android OS 9 (Pie), location services permission is required for WiFi scanning to function. As a result, we had to update the application to request these permissions. As always, we will not store or transmit your location information at any time - privacy is important! However, for those users who wish to remain using the old version of the application, it will be available for any Android device using Android 8 (Oreo) and lower OS for a period of time.
 
 ### **Play Store Instructions:**
-To install old version, just uninstall the latest version of the application from your device, go to the play store and install the application. It will automatically install old version. Disable automatic update.
+To install old version, just uninstall the latest version of the application from your device, go to the play store and install the application. It will automatically install old version, as long as device is not running Android 9 (Pie). Do not forget to disable automatic update.
 
 ### **F-Droid Instructions:**
-To install old version, just uninstall the latest version of the application from your device. F-Droid website has different versions of APK available for download directly, select version 1.9.3 of the application, download and install it.
+To install old version, just uninstall the latest version of the application from your device. F-Droid website has different versions of APK available for download directly, select version 1.9.3 of the application, download and install it. Do not forget to disable automatic update.
 
 ### **GitHub Instructions:**
 And last but not least, APK files are available in the release section of the application in the GitHub.
