@@ -5,10 +5,10 @@ Since the latest release of Android OS 9 (Pie), location services permission is 
 To install old version, just uninstall the latest version of the application from your device, go to the play store and install the application. It will automatically install old version, as long as device is not running Android 9 (Pie). Do not forget to disable automatic update.
 
 ### **F-Droid Instructions:**
-To install old version, just uninstall the latest version of the application from your device. F-Droid website has different versions of APK available for download directly, select version 1.9.3 of the application, download and install it. Do not forget to disable automatic update.
+To install old version, just uninstall the latest version of the application from your device. [F-Droid](https://f-droid.org/repository/browse/?fdid=com.vrem.wifianalyzer) website has different versions of APK available for download directly, select version 1.9.3 of the application, download and install it. Do not forget to disable automatic update.
 
 ### **GitHub Instructions:**
-And last but not least, APK files are available in the release section of the application in the GitHub.
+And last but not least, APK files are available in the release section of the application in the [GitHub](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/releases).
 
 ## Android Wi-Fi scanning overview documentation references
 - [Wi-Fi scanning overview](https://developer.android.com/guide/topics/connectivity/wifi-scan)
