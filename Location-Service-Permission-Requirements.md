@@ -16,6 +16,19 @@ And last but not least, APK files are available in the release section of the ap
 - [Permissions](https://developer.android.com/guide/topics/connectivity/wifi-scan#wifi-scan-permissions)
 - [Throttling](https://developer.android.com/guide/topics/connectivity/wifi-scan#wifi-scan-throttling)
 
+Request permission to access nearby Wi-Fi devices
+
+### Android 13 (API level 33) or higher additional permissions requirements 
+- NEARBY_WIFI_DEVICES
+- Android documentation reference: [Permissions](https://developer.android.com/develop/connectivity/wifi/wifi-permissions)
+
+### Android 10 (API level 29) and higher Wi-Fi scanning permissions requirements 
+- ACCESS_FINE_LOCATION
+- CHANGE_WIFI_STATE
+- ACCESS_WIFI_STATE
+- Location services must be enabled on the device
+- Android documentation reference: [Permissions](https://developer.android.com/guide/topics/connectivity/wifi-scan#wifi-scan-permissions)
+
 ### Android OS 9 Wi-Fi scanning permissions requirements 
 - ACCESS_FINE_LOCATION or ACCESS_COARSE_LOCATION
 - CHANGE_WIFI_STATE
