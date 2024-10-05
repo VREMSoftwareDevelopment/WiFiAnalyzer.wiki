@@ -1,4 +1,4 @@
-Bug reports can be submitted [here](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/issues) or use [discussions](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/discussions) to discuss application features if you do not have GitHub account.
+Bug reports can be submitted [here](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/issues) or use [discussions](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/discussions) to discuss application features.
 
 # How to report a bug
 - Please search issues (open and closed) to see the issues has already been reported. - If an issue has already been reported, feel free to add more information to it. Otherwise, create a new issue.
