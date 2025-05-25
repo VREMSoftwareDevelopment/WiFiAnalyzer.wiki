@@ -1,5 +1,5 @@
 ## Location Service Permission Requirements
-Since the latest release of Android OS 9 (Pie), location services permission is required for WiFi scanning to function. As a result, we had to update the application to request these permissions. As always, we will not store or transmit your location information at any time - privacy is important! However, for those users who wish to remain using the old version of the application, it will be available for any Android device using Android 8 (Oreo) and lower OS for a period of time.
+Since the latest release of Android OS 9 (Pie), location services permission is required for Wi-Fi scanning to function. As a result, we had to update the application to request these permissions. As always, we will not store or transmit your location information at any time - privacy is important! However, for those users who wish to remain using the old version of the application, it will be available for any Android device using Android 8 (Oreo) and lower OS for a period of time.
 
 ### **Play Store Instructions:**
 To install old version, just uninstall the latest version of the application from your device, go to the play store and install the application. It will automatically install old version, as long as device is not running Android 9 (Pie). Do not forget to disable automatic update.
@@ -43,6 +43,6 @@ Request permission to access nearby Wi-Fi devices
 - Android documentation reference: [Permissions](https://developer.android.com/guide/topics/connectivity/wifi-scan#wifi-scan-permissions)
 
 ### Android OS 6 may require Location Service to be switched on
-Some users running Android OS 6+ (Marshmallow) have reported that the location service must be enabled for the application to see WiFi networks. Users using the the above versions of Android OS may need to turn on the location service, even though WiFi Analyzer does not explicitly require it. This appears to be attributed to permission model changes since Android Marshmallow, the knowledge of nearby WiFi access points is regarded as containing location information and is protected by location permission.
+Some users running Android OS 6+ (Marshmallow) have reported that the location service must be enabled for the application to see Wi-Fi networks. Users using the the above versions of Android OS may need to turn on the location service, even though WiFiAnalyzer does not explicitly require it. This appears to be attributed to permission model changes since Android Marshmallow, the knowledge of nearby WiFi access points is regarded as containing location information and is protected by location permission.
 - Android documentation reference: [Hardware Identifier](https://developer.android.com/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id)
 
